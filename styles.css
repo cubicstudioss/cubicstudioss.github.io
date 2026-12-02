@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    /* Transitions from top to bottom by default */
+    background: linear-gradient(#302d2d, #1a1717);
+}
+
+
+.textprimary {
+    color: #7ee629;
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+.textsecondary {
+    color: #a7c1d6;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+}
